@@ -30,6 +30,8 @@ BASKET = [
     ("Dairy",         "Mother Dairy","Curd",                    400, "g",  50),
     ("Dairy",         "Amul",        "Cheese Slices",           200, "g", 145),
     ("Dairy",         "Nestle",      "Paneer",                  200, "g",  95),
+    ("Dairy",         "Fresh",       "Eggs 6-pack",               6, "unit", 48),
+    ("Staples",       "Britannia",   "Whole Wheat Bread",       450, "g",  55),
     ("Staples",       "Aashirvaad",  "Atta Whole Wheat",       5000, "g", 285),
     ("Staples",       "India Gate",  "Basmati Rice",           1000, "g", 165),
     ("Staples",       "Fortune",     "Sunflower Oil",          1000, "ml",150),
