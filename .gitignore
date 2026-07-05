@@ -1,0 +1,22 @@
+# Data — keep the basket + template + your collected prices, ignore processed
+data/processed/
+*.parquet
+*.duckdb
+*.duckdb.wal
+
+# Generated outputs
+reports/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Power BI local files (keep the published dashboard)
+*.pbix
+!powerbi/quick_commerce_dashboard.pbix
+
+# OS
+Thumbs.db
+.DS_Store

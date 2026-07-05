@@ -1,0 +1,201 @@
+product_id,category,brand,product_name,pack_size_value,pack_size_unit,platform,mrp_inr,selling_price_inr,available,data_source
+P001,Dairy,Amul,Toned Milk,500,ml,Blinkit,30,26,1,SAMPLE
+P001,Dairy,Amul,Toned Milk,500,ml,Zepto,30,22,1,SAMPLE
+P001,Dairy,Amul,Toned Milk,500,ml,Instamart,30,27,1,SAMPLE
+P001,Dairy,Amul,Toned Milk,500,ml,Flipkart Minutes,30,24,1,SAMPLE
+P001,Dairy,Amul,Toned Milk,500,ml,Amazon Now,30,24,1,SAMPLE
+P002,Dairy,Amul,Butter,100,g,Blinkit,62,46,1,SAMPLE
+P002,Dairy,Amul,Butter,100,g,Zepto,62,48,1,SAMPLE
+P002,Dairy,Amul,Butter,100,g,Instamart,62,56,1,SAMPLE
+P002,Dairy,Amul,Butter,100,g,Flipkart Minutes,62,47,1,SAMPLE
+P002,Dairy,Amul,Butter,100,g,Amazon Now,62,56,1,SAMPLE
+P003,Dairy,Mother Dairy,Curd,400,g,Blinkit,50,46,1,SAMPLE
+P003,Dairy,Mother Dairy,Curd,400,g,Zepto,50,40,1,SAMPLE
+P003,Dairy,Mother Dairy,Curd,400,g,Instamart,50,50,1,SAMPLE
+P003,Dairy,Mother Dairy,Curd,400,g,Flipkart Minutes,50,45,1,SAMPLE
+P003,Dairy,Mother Dairy,Curd,400,g,Amazon Now,50,50,1,SAMPLE
+P004,Dairy,Amul,Cheese Slices,200,g,Blinkit,145,114,1,SAMPLE
+P004,Dairy,Amul,Cheese Slices,200,g,Zepto,145,132,1,SAMPLE
+P004,Dairy,Amul,Cheese Slices,200,g,Instamart,145,119,1,SAMPLE
+P004,Dairy,Amul,Cheese Slices,200,g,Flipkart Minutes,145,115,1,SAMPLE
+P004,Dairy,Amul,Cheese Slices,200,g,Amazon Now,145,132,1,SAMPLE
+P005,Dairy,Nestle,Paneer,200,g,Blinkit,95,79,1,SAMPLE
+P005,Dairy,Nestle,Paneer,200,g,Zepto,95,70,1,SAMPLE
+P005,Dairy,Nestle,Paneer,200,g,Instamart,95,89,1,SAMPLE
+P005,Dairy,Nestle,Paneer,200,g,Flipkart Minutes,95,95,1,SAMPLE
+P005,Dairy,Nestle,Paneer,200,g,Amazon Now,95,,0,SAMPLE
+P006,Staples,Aashirvaad,Atta Whole Wheat,5000,g,Blinkit,285,214,1,SAMPLE
+P006,Staples,Aashirvaad,Atta Whole Wheat,5000,g,Zepto,285,223,1,SAMPLE
+P006,Staples,Aashirvaad,Atta Whole Wheat,5000,g,Instamart,285,229,1,SAMPLE
+P006,Staples,Aashirvaad,Atta Whole Wheat,5000,g,Flipkart Minutes,285,223,1,SAMPLE
+P006,Staples,Aashirvaad,Atta Whole Wheat,5000,g,Amazon Now,285,285,1,SAMPLE
+P007,Staples,India Gate,Basmati Rice,1000,g,Blinkit,165,145,1,SAMPLE
+P007,Staples,India Gate,Basmati Rice,1000,g,Zepto,165,145,1,SAMPLE
+P007,Staples,India Gate,Basmati Rice,1000,g,Instamart,165,141,1,SAMPLE
+P007,Staples,India Gate,Basmati Rice,1000,g,Flipkart Minutes,165,,0,SAMPLE
+P007,Staples,India Gate,Basmati Rice,1000,g,Amazon Now,165,139,1,SAMPLE
+P008,Staples,Fortune,Sunflower Oil,1000,ml,Blinkit,150,116,1,SAMPLE
+P008,Staples,Fortune,Sunflower Oil,1000,ml,Zepto,150,128,1,SAMPLE
+P008,Staples,Fortune,Sunflower Oil,1000,ml,Instamart,150,117,1,SAMPLE
+P008,Staples,Fortune,Sunflower Oil,1000,ml,Flipkart Minutes,150,150,1,SAMPLE
+P008,Staples,Fortune,Sunflower Oil,1000,ml,Amazon Now,150,127,1,SAMPLE
+P009,Staples,Tata,Salt,1000,g,Blinkit,28,26,1,SAMPLE
+P009,Staples,Tata,Salt,1000,g,Zepto,28,27,1,SAMPLE
+P009,Staples,Tata,Salt,1000,g,Instamart,28,22,1,SAMPLE
+P009,Staples,Tata,Salt,1000,g,Flipkart Minutes,28,25,1,SAMPLE
+P009,Staples,Tata,Salt,1000,g,Amazon Now,28,24,1,SAMPLE
+P010,Staples,Tata Sampann,Toor Dal,1000,g,Blinkit,175,122,1,SAMPLE
+P010,Staples,Tata Sampann,Toor Dal,1000,g,Zepto,175,156,1,SAMPLE
+P010,Staples,Tata Sampann,Toor Dal,1000,g,Instamart,175,132,1,SAMPLE
+P010,Staples,Tata Sampann,Toor Dal,1000,g,Flipkart Minutes,175,163,1,SAMPLE
+P010,Staples,Tata Sampann,Toor Dal,1000,g,Amazon Now,175,156,1,SAMPLE
+P011,Staples,Madhur,Sugar,1000,g,Blinkit,55,51,1,SAMPLE
+P011,Staples,Madhur,Sugar,1000,g,Zepto,55,45,1,SAMPLE
+P011,Staples,Madhur,Sugar,1000,g,Instamart,55,49,1,SAMPLE
+P011,Staples,Madhur,Sugar,1000,g,Flipkart Minutes,55,,0,SAMPLE
+P011,Staples,Madhur,Sugar,1000,g,Amazon Now,55,50,1,SAMPLE
+P012,Snacks,Lay's,Classic Salted Chips,90,g,Blinkit,50,38,1,SAMPLE
+P012,Snacks,Lay's,Classic Salted Chips,90,g,Zepto,50,33,1,SAMPLE
+P012,Snacks,Lay's,Classic Salted Chips,90,g,Instamart,50,46,1,SAMPLE
+P012,Snacks,Lay's,Classic Salted Chips,90,g,Flipkart Minutes,50,35,1,SAMPLE
+P012,Snacks,Lay's,Classic Salted Chips,90,g,Amazon Now,50,49,1,SAMPLE
+P013,Snacks,Haldiram's,Aloo Bhujia,200,g,Blinkit,62,50,1,SAMPLE
+P013,Snacks,Haldiram's,Aloo Bhujia,200,g,Zepto,62,54,1,SAMPLE
+P013,Snacks,Haldiram's,Aloo Bhujia,200,g,Instamart,62,54,1,SAMPLE
+P013,Snacks,Haldiram's,Aloo Bhujia,200,g,Flipkart Minutes,62,53,1,SAMPLE
+P013,Snacks,Haldiram's,Aloo Bhujia,200,g,Amazon Now,62,,0,SAMPLE
+P014,Snacks,Britannia,Good Day Cookies,200,g,Blinkit,45,45,1,SAMPLE
+P014,Snacks,Britannia,Good Day Cookies,200,g,Zepto,45,,0,SAMPLE
+P014,Snacks,Britannia,Good Day Cookies,200,g,Instamart,45,38,1,SAMPLE
+P014,Snacks,Britannia,Good Day Cookies,200,g,Flipkart Minutes,45,32,1,SAMPLE
+P014,Snacks,Britannia,Good Day Cookies,200,g,Amazon Now,45,35,1,SAMPLE
+P015,Snacks,Parle,Parle-G Biscuits,800,g,Blinkit,90,82,1,SAMPLE
+P015,Snacks,Parle,Parle-G Biscuits,800,g,Zepto,90,80,1,SAMPLE
+P015,Snacks,Parle,Parle-G Biscuits,800,g,Instamart,90,83,1,SAMPLE
+P015,Snacks,Parle,Parle-G Biscuits,800,g,Flipkart Minutes,90,74,1,SAMPLE
+P015,Snacks,Parle,Parle-G Biscuits,800,g,Amazon Now,90,90,1,SAMPLE
+P016,Snacks,Cadbury,Dairy Milk,110,g,Blinkit,100,84,1,SAMPLE
+P016,Snacks,Cadbury,Dairy Milk,110,g,Zepto,100,79,1,SAMPLE
+P016,Snacks,Cadbury,Dairy Milk,110,g,Instamart,100,94,1,SAMPLE
+P016,Snacks,Cadbury,Dairy Milk,110,g,Flipkart Minutes,100,77,1,SAMPLE
+P016,Snacks,Cadbury,Dairy Milk,110,g,Amazon Now,100,68,1,SAMPLE
+P017,Snacks,Maggi,2-Minute Noodles 12pk,840,g,Blinkit,168,139,1,SAMPLE
+P017,Snacks,Maggi,2-Minute Noodles 12pk,840,g,Zepto,168,133,1,SAMPLE
+P017,Snacks,Maggi,2-Minute Noodles 12pk,840,g,Instamart,168,145,1,SAMPLE
+P017,Snacks,Maggi,2-Minute Noodles 12pk,840,g,Flipkart Minutes,168,168,1,SAMPLE
+P017,Snacks,Maggi,2-Minute Noodles 12pk,840,g,Amazon Now,168,130,1,SAMPLE
+P018,Beverages,Coca-Cola,Coke 750ml,750,ml,Blinkit,40,34,1,SAMPLE
+P018,Beverages,Coca-Cola,Coke 750ml,750,ml,Zepto,40,31,1,SAMPLE
+P018,Beverages,Coca-Cola,Coke 750ml,750,ml,Instamart,40,34,1,SAMPLE
+P018,Beverages,Coca-Cola,Coke 750ml,750,ml,Flipkart Minutes,40,34,1,SAMPLE
+P018,Beverages,Coca-Cola,Coke 750ml,750,ml,Amazon Now,40,36,1,SAMPLE
+P019,Beverages,Tata Tea,Premium Tea,500,g,Blinkit,275,228,1,SAMPLE
+P019,Beverages,Tata Tea,Premium Tea,500,g,Zepto,275,217,1,SAMPLE
+P019,Beverages,Tata Tea,Premium Tea,500,g,Instamart,275,222,1,SAMPLE
+P019,Beverages,Tata Tea,Premium Tea,500,g,Flipkart Minutes,275,256,1,SAMPLE
+P019,Beverages,Tata Tea,Premium Tea,500,g,Amazon Now,275,260,1,SAMPLE
+P020,Beverages,Nescafe,Classic Coffee,100,g,Blinkit,330,299,1,SAMPLE
+P020,Beverages,Nescafe,Classic Coffee,100,g,Zepto,330,302,1,SAMPLE
+P020,Beverages,Nescafe,Classic Coffee,100,g,Instamart,330,289,1,SAMPLE
+P020,Beverages,Nescafe,Classic Coffee,100,g,Flipkart Minutes,330,280,1,SAMPLE
+P020,Beverages,Nescafe,Classic Coffee,100,g,Amazon Now,330,235,1,SAMPLE
+P021,Beverages,Real,Mixed Fruit Juice,1000,ml,Blinkit,120,99,1,SAMPLE
+P021,Beverages,Real,Mixed Fruit Juice,1000,ml,Zepto,120,116,1,SAMPLE
+P021,Beverages,Real,Mixed Fruit Juice,1000,ml,Instamart,120,96,1,SAMPLE
+P021,Beverages,Real,Mixed Fruit Juice,1000,ml,Flipkart Minutes,120,99,1,SAMPLE
+P021,Beverages,Real,Mixed Fruit Juice,1000,ml,Amazon Now,120,106,1,SAMPLE
+P022,Beverages,Bisleri,Water 1L,1000,ml,Blinkit,20,17,1,SAMPLE
+P022,Beverages,Bisleri,Water 1L,1000,ml,Zepto,20,16,1,SAMPLE
+P022,Beverages,Bisleri,Water 1L,1000,ml,Instamart,20,16,1,SAMPLE
+P022,Beverages,Bisleri,Water 1L,1000,ml,Flipkart Minutes,20,19,1,SAMPLE
+P022,Beverages,Bisleri,Water 1L,1000,ml,Amazon Now,20,14,1,SAMPLE
+P023,Personal Care,Colgate,Toothpaste,200,g,Blinkit,115,104,1,SAMPLE
+P023,Personal Care,Colgate,Toothpaste,200,g,Zepto,115,101,1,SAMPLE
+P023,Personal Care,Colgate,Toothpaste,200,g,Instamart,115,100,1,SAMPLE
+P023,Personal Care,Colgate,Toothpaste,200,g,Flipkart Minutes,115,95,1,SAMPLE
+P023,Personal Care,Colgate,Toothpaste,200,g,Amazon Now,115,110,1,SAMPLE
+P024,Personal Care,Dove,Soap 3-pack,375,g,Blinkit,165,162,1,SAMPLE
+P024,Personal Care,Dove,Soap 3-pack,375,g,Zepto,165,126,1,SAMPLE
+P024,Personal Care,Dove,Soap 3-pack,375,g,Instamart,165,146,1,SAMPLE
+P024,Personal Care,Dove,Soap 3-pack,375,g,Flipkart Minutes,165,145,1,SAMPLE
+P024,Personal Care,Dove,Soap 3-pack,375,g,Amazon Now,165,144,1,SAMPLE
+P025,Personal Care,Head&Shoulders,Shampoo,340,ml,Blinkit,340,304,1,SAMPLE
+P025,Personal Care,Head&Shoulders,Shampoo,340,ml,Zepto,340,268,1,SAMPLE
+P025,Personal Care,Head&Shoulders,Shampoo,340,ml,Instamart,340,339,1,SAMPLE
+P025,Personal Care,Head&Shoulders,Shampoo,340,ml,Flipkart Minutes,340,297,1,SAMPLE
+P025,Personal Care,Head&Shoulders,Shampoo,340,ml,Amazon Now,340,269,1,SAMPLE
+P026,Personal Care,Gillette,Razor Cartridges 4s,4,unit,Blinkit,399,356,1,SAMPLE
+P026,Personal Care,Gillette,Razor Cartridges 4s,4,unit,Zepto,399,301,1,SAMPLE
+P026,Personal Care,Gillette,Razor Cartridges 4s,4,unit,Instamart,399,318,1,SAMPLE
+P026,Personal Care,Gillette,Razor Cartridges 4s,4,unit,Flipkart Minutes,399,307,1,SAMPLE
+P026,Personal Care,Gillette,Razor Cartridges 4s,4,unit,Amazon Now,399,,0,SAMPLE
+P027,Personal Care,Nivea,Body Lotion,400,ml,Blinkit,299,299,1,SAMPLE
+P027,Personal Care,Nivea,Body Lotion,400,ml,Zepto,299,235,1,SAMPLE
+P027,Personal Care,Nivea,Body Lotion,400,ml,Instamart,299,254,1,SAMPLE
+P027,Personal Care,Nivea,Body Lotion,400,ml,Flipkart Minutes,299,203,1,SAMPLE
+P027,Personal Care,Nivea,Body Lotion,400,ml,Amazon Now,299,251,1,SAMPLE
+P028,Household,Surf Excel,Detergent Powder,1000,g,Blinkit,140,134,1,SAMPLE
+P028,Household,Surf Excel,Detergent Powder,1000,g,Zepto,140,113,1,SAMPLE
+P028,Household,Surf Excel,Detergent Powder,1000,g,Instamart,140,116,1,SAMPLE
+P028,Household,Surf Excel,Detergent Powder,1000,g,Flipkart Minutes,140,140,1,SAMPLE
+P028,Household,Surf Excel,Detergent Powder,1000,g,Amazon Now,140,121,1,SAMPLE
+P029,Household,Vim,Dishwash Bar 3s,600,g,Blinkit,60,51,1,SAMPLE
+P029,Household,Vim,Dishwash Bar 3s,600,g,Zepto,60,48,1,SAMPLE
+P029,Household,Vim,Dishwash Bar 3s,600,g,Instamart,60,47,1,SAMPLE
+P029,Household,Vim,Dishwash Bar 3s,600,g,Flipkart Minutes,60,,0,SAMPLE
+P029,Household,Vim,Dishwash Bar 3s,600,g,Amazon Now,60,60,1,SAMPLE
+P030,Household,Harpic,Toilet Cleaner,1000,ml,Blinkit,192,142,1,SAMPLE
+P030,Household,Harpic,Toilet Cleaner,1000,ml,Zepto,192,166,1,SAMPLE
+P030,Household,Harpic,Toilet Cleaner,1000,ml,Instamart,192,176,1,SAMPLE
+P030,Household,Harpic,Toilet Cleaner,1000,ml,Flipkart Minutes,192,177,1,SAMPLE
+P030,Household,Harpic,Toilet Cleaner,1000,ml,Amazon Now,192,192,1,SAMPLE
+P031,Household,Lizol,Floor Cleaner,975,ml,Blinkit,210,189,1,SAMPLE
+P031,Household,Lizol,Floor Cleaner,975,ml,Zepto,210,181,1,SAMPLE
+P031,Household,Lizol,Floor Cleaner,975,ml,Instamart,210,182,1,SAMPLE
+P031,Household,Lizol,Floor Cleaner,975,ml,Flipkart Minutes,210,169,1,SAMPLE
+P031,Household,Lizol,Floor Cleaner,975,ml,Amazon Now,210,210,1,SAMPLE
+P032,Household,Good Knight,Mosquito Refill,45,ml,Blinkit,80,71,1,SAMPLE
+P032,Household,Good Knight,Mosquito Refill,45,ml,Zepto,80,80,1,SAMPLE
+P032,Household,Good Knight,Mosquito Refill,45,ml,Instamart,80,67,1,SAMPLE
+P032,Household,Good Knight,Mosquito Refill,45,ml,Flipkart Minutes,80,54,1,SAMPLE
+P032,Household,Good Knight,Mosquito Refill,45,ml,Amazon Now,80,70,1,SAMPLE
+P033,Household,Origami,Kitchen Towel 2-roll,2,unit,Blinkit,99,91,1,SAMPLE
+P033,Household,Origami,Kitchen Towel 2-roll,2,unit,Zepto,99,83,1,SAMPLE
+P033,Household,Origami,Kitchen Towel 2-roll,2,unit,Instamart,99,80,1,SAMPLE
+P033,Household,Origami,Kitchen Towel 2-roll,2,unit,Flipkart Minutes,99,92,1,SAMPLE
+P033,Household,Origami,Kitchen Towel 2-roll,2,unit,Amazon Now,99,,0,SAMPLE
+P034,Fruits & Veg,Fresh,Banana,1000,g,Blinkit,60,60,1,SAMPLE
+P034,Fruits & Veg,Fresh,Banana,1000,g,Zepto,60,55,1,SAMPLE
+P034,Fruits & Veg,Fresh,Banana,1000,g,Instamart,60,54,1,SAMPLE
+P034,Fruits & Veg,Fresh,Banana,1000,g,Flipkart Minutes,60,45,1,SAMPLE
+P034,Fruits & Veg,Fresh,Banana,1000,g,Amazon Now,60,52,1,SAMPLE
+P035,Fruits & Veg,Fresh,Onion,1000,g,Blinkit,45,37,1,SAMPLE
+P035,Fruits & Veg,Fresh,Onion,1000,g,Zepto,45,36,1,SAMPLE
+P035,Fruits & Veg,Fresh,Onion,1000,g,Instamart,45,35,1,SAMPLE
+P035,Fruits & Veg,Fresh,Onion,1000,g,Flipkart Minutes,45,39,1,SAMPLE
+P035,Fruits & Veg,Fresh,Onion,1000,g,Amazon Now,45,43,1,SAMPLE
+P036,Fruits & Veg,Fresh,Tomato,1000,g,Blinkit,40,40,1,SAMPLE
+P036,Fruits & Veg,Fresh,Tomato,1000,g,Zepto,40,32,1,SAMPLE
+P036,Fruits & Veg,Fresh,Tomato,1000,g,Instamart,40,32,1,SAMPLE
+P036,Fruits & Veg,Fresh,Tomato,1000,g,Flipkart Minutes,40,32,1,SAMPLE
+P036,Fruits & Veg,Fresh,Tomato,1000,g,Amazon Now,40,37,1,SAMPLE
+P037,Fruits & Veg,Fresh,Potato,1000,g,Blinkit,38,,0,SAMPLE
+P037,Fruits & Veg,Fresh,Potato,1000,g,Zepto,38,27,1,SAMPLE
+P037,Fruits & Veg,Fresh,Potato,1000,g,Instamart,38,38,1,SAMPLE
+P037,Fruits & Veg,Fresh,Potato,1000,g,Flipkart Minutes,38,32,1,SAMPLE
+P037,Fruits & Veg,Fresh,Potato,1000,g,Amazon Now,38,34,1,SAMPLE
+P038,Fruits & Veg,Fresh,Apple Shimla,1000,g,Blinkit,180,176,1,SAMPLE
+P038,Fruits & Veg,Fresh,Apple Shimla,1000,g,Zepto,180,158,1,SAMPLE
+P038,Fruits & Veg,Fresh,Apple Shimla,1000,g,Instamart,180,152,1,SAMPLE
+P038,Fruits & Veg,Fresh,Apple Shimla,1000,g,Flipkart Minutes,180,147,1,SAMPLE
+P038,Fruits & Veg,Fresh,Apple Shimla,1000,g,Amazon Now,180,147,1,SAMPLE
+P039,Baby & Misc,Pampers,Diapers M 8s,8,unit,Blinkit,199,180,1,SAMPLE
+P039,Baby & Misc,Pampers,Diapers M 8s,8,unit,Zepto,199,136,1,SAMPLE
+P039,Baby & Misc,Pampers,Diapers M 8s,8,unit,Instamart,199,159,1,SAMPLE
+P039,Baby & Misc,Pampers,Diapers M 8s,8,unit,Flipkart Minutes,199,181,1,SAMPLE
+P039,Baby & Misc,Pampers,Diapers M 8s,8,unit,Amazon Now,199,,0,SAMPLE
+P040,Baby & Misc,Cerelac,Baby Cereal,300,g,Blinkit,250,203,1,SAMPLE
+P040,Baby & Misc,Cerelac,Baby Cereal,300,g,Zepto,250,223,1,SAMPLE
+P040,Baby & Misc,Cerelac,Baby Cereal,300,g,Instamart,250,188,1,SAMPLE
+P040,Baby & Misc,Cerelac,Baby Cereal,300,g,Flipkart Minutes,250,200,1,SAMPLE
+P040,Baby & Misc,Cerelac,Baby Cereal,300,g,Amazon Now,250,212,1,SAMPLE
